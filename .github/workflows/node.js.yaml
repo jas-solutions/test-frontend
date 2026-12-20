@@ -10,4 +10,4 @@ on:
 
 jobs:
   build-and-test:
-    uses: guaxinobi/workflows/.github/workflows/node-js-workflow.yaml@main
+    uses: jas-solutions/workflows/.github/workflows/node-js-workflow.yaml@main
