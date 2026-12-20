@@ -1,6 +1,5 @@
 name: Test workflow from worklows repo
-on: 
-  workflow_push: main
+on: [push]
 jobs:
   test-job:
     runs-on: ubuntu-latest
