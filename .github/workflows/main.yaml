@@ -1,5 +1,6 @@
 name: Test workflow from worklows repo
-on: [push]
+on: 
+  0: push
 jobs:
   test-job:
     uses: guaxinobi/workflows/.github/workflows/first-action.yml@main
