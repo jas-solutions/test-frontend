@@ -1,8 +1,5 @@
 name: Test workflow from worklows repo
-on: 
-  push:
-    branches:
-      0: main
+on: [push]
 
 jobs:
   test-job:
